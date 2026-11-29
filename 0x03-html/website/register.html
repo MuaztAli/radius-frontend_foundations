@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a guided heritage, forest, or farm tour in Sigimo, Jimma Zone, or search our visitor topics.">
+  <title>Book a Tour — Visit Sigimo</title>
+</head>
+<body id="top">
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <p><strong>Visit Sigimo</strong> &mdash; Birthplace of Bilille &amp; Jimma Zone Travel Guide</p>
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Sigimo</a></li>
+        <li><a href="schedule.html">Tour Schedule &amp; Media</a></li>
+        <li><a href="register.html" aria-current="page">Book a Tour</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Book a Guided Tour in Sigimo</h1>
+
+    <section>
+      <h2>Search Tours and Topics</h2>
+      <form action="/search" method="get">
+        <label for="site-search">Search Bilille heritage, forest walks, or honey tours:</label>
+        <input type="text" id="site-search" name="q" required>
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <hr>
+
+    <section>
+      <h2>Visitor Booking Form</h2>
+      <form action="/submit" method="post">
+        <fieldset>
+          <legend>Your Contact Details</legend>
+
+          <p>
+            <label for="full-name">Full Name (required, 3 to 50 letters):</label><br>
+            <input type="text" id="full-name" name="full_name" required minlength="3" maxlength="50">
+          </p>
+
+          <p>
+            <label for="email">Email Address (required):</label><br>
+            <input type="email" id="email" name="email" required>
+          </p>
+
+          <p>
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone">
+          </p>
+
+          <p>
+            <label for="username">Username (4 to 16 letters or numbers):</label><br>
+            <input type="text" id="username" name="username" required pattern="[A-Za-z0-9]{4,16}" title="Use 4 to 16 letters or numbers only, with no spaces.">
+          </p>
+
+          <p>
+            <label for="password">Booking Password (at least 8 characters):</label><br>
+            <input type="password" id="password" name="password" required minlength="8">
+          </p>
+        </fieldset>
+        <fieldset>
+          <legend>Choose Your Tour and Date</legend>
+
+          <p>
+            <label for="tour-route">Select a Tour:</label><br>
+            <select id="tour-route" name="tour_route" required>
+              <option value="">-- Choose a tour --</option>
+              <option value="bilille">Bilille (Mahbuba) Birthplace &amp; Village History Walk</option>
+              <option value="hilltop">Sigmo Hilltop &amp; Valley View Walk</option>
+              <option value="forest">Sigmo-Geba Forest Bird &amp; Tree Trail</option>
+              <option value="honey">Forest Beekeeping &amp; Honey Tasting Visit</option>
+              <option value="waterfall">Coffee Garden &amp; Waterfall Hike</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="tour-date">Visit Date (Dec 2026 to Dec 2027):</label><br>
+            <input type="date" id="tour-date" name="tour_date" required min="2026-12-01" max="2027-12-31">
+          </p>
+
+          <p>
+            <label for="group-size">Number of Visitors (1 to 15):</label><br>
+            <input type="number" id="group-size" name="group_size" required min="1" max="15">
+          </p>
+
+          <fieldset>
+            <legend>Guide Language</legend>
+            <input type="radio" id="lang-om" name="guide_language" value="afaan_oromo" checked>
+            <label for="lang-om">Afaan Oromo</label><br>
+
+            <input type="radio" id="lang-en" name="guide_language" value="english">
+            <label for="lang-en">English</label><br>
+
+            <input type="radio" id="lang-am" name="guide_language" value="amharic">
+            <label for="lang-am">Amharic</label>
+          </fieldset>
+
+          <p>
+            <label for="notes">Extra Notes or Questions (max 300 characters):</label><br>
+            <textarea id="notes" name="notes" rows="4" maxlength="300"></textarea>
+          </p>
+
+          <p>
+            <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+            <label for="newsletter">Send me updates about seasonal events in Sigimo</label>
+          </p>
+
+          <p>
+            <input type="checkbox" id="terms" name="terms" value="accepted" required>
+            <label for="terms">I agree to follow forest safety and nature protection rules (required)</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <button type="submit">Submit Booking</button>
+          <button type="reset">Clear Form</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <img src="images/divider-leaf.png" alt="" width="48" height="24">
+    <p>
+      <span aria-hidden="true">&#9749;</span> Visit Sigimo Travel Guide &bull; Birthplace of Bilille &bull; Sigimo, Jimma Zone, Oromia &copy; 2026
+    </p>
+    <p>
+      <a href="#top" aria-label="Back to top of page">&#8593;</a>
+    </p>
+  </footer>
+</body>
+</html>
