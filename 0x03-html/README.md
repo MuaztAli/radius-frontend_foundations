@@ -20,7 +20,7 @@ python -m http.server 8000
 - website/images/sigimo-coffee.jpg: Shade-grown Arabica coffee cherries — Wikimedia Commons (CC BY-SA 3.0).
 - website/images/divider-leaf.png: Created by Muaz Tahir Aliyi (2026), public domain.
 - website/media/sigimo-tour.webm: Natural landscape highland video — Wikimedia Commons (Natural_landscape_(Himachal_Pradesh).webm, CC BY-SA 4.0).
-- website/media/sigimo-ambience.mp3: Forest bird ambience audio — Wikimedia Commons (Atmo – Waldatmo Vögel.mp3, check exact license on Wikimedia Commons).
+- website/media/sigimo-ambience.mp3: Forest bird ambience audio — Wikimedia Commons (Atmo – Waldatmo Vögel.mp3, CC0 1.0 Universal (Public Domain), Wikimedia Commons (File:Atmo_-_waldatmo_vogel.mp3).
 
 ## Hardest Problem Solved
 Building a complete four-page travel website and validated booking form using pure HTML with zero CSS or JavaScript while keeping the structure clear and accessible. Using logical headings, semantic landmarks, table scope attributes, and connected <label> elements made every page easy to navigate by keyboard and screen reader.
