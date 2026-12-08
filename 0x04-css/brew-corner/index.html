@@ -4,38 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Brew Corner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="site-nav">
-      <a href="#buna" class="nav-link">Buna</a>
-      <a href="#snacks" class="nav-link">Snacks</a>
-      <a href="#macchiato" class="nav-link">Macchiato</a>
+  <header class="header">
+    <nav class="nav">
+      <a href="#buna" class="nav__link">Buna</a>
+      <a href="#snacks" class="nav__link">Snacks</a>
+      <a href="#macchiato" class="nav__link">Macchiato</a>
     </nav>
+    <h1 class="header__title">Welcome to Brew Corner</h1>
   </header>
 
   <main>
-    <h1 id="welcome">Welcome to Brew Corner</h1>
-
     <div class="hero">
       <h2>Freshly Roasted Jimma Buna Every Morning</h2>
     </div>
 
-    <div class="menu-card" id="buna">
+    <div class="card card--featured" id="buna">
       <div class="avatar"></div>
-      <h2>Jimma Jebena Buna</h2>
+      <h2 class="card__title">Jimma Jebena Buna</h2>
       <p>Freshly roasted on-site and brewed slowly in a clay jebena, served hot with a touch of wild forest honey or fresh tena adam.</p>
     </div>
 
-    <div class="menu-card" id="snacks">
-      <h2>Warm Himbasha &amp; Sambusa</h2>
+    <div class="card" id="snacks">
+      <h2 class="card__title">Warm Himbasha &amp; Sambusa</h2>
       <p>Soft, cardamom-scented traditional bread served warm alongside crisp, golden lentil sambusas straight from the kitchen.</p>
     </div>
 
-    <div class="menu-card" id="macchiato">
-      <h2>Macchiato &amp; Afternoon Kolo</h2>
+    <div class="card" id="macchiato">
+      <h2 class="card__title">Macchiato &amp; Afternoon Kolo</h2>
       <p>Bold Ethiopian espresso layered with velvety steamed milk, paired with a small bowl of roasted barley and spiced chickpea kolo.</p>
     </div>
 
